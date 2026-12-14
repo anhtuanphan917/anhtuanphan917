@@ -63,6 +63,14 @@
 
 > Videos and project details are on my **[portfolio](https://majestic-tiramisu-401cb1.netlify.app)**.
 
+### Open-source Unity packages
+
+| Package | What it shows |
+|---|---|
+| 🃏 **[unity-deckbuilder-core](https://github.com/anhtuanphan917/unity-deckbuilder-core)** | Turn-based card battle rules in pure C#: composable card effects, enemy intents, event-driven view, ScriptableObject authoring, unit tests. |
+| 🛠️ **[unity-editor-toolkit](https://github.com/anhtuanphan917/unity-editor-toolkit)** | Production editor tools: missing reference finder, unused asset report, batch rename with live preview. |
+| 📱 **[unity-mobile-services](https://github.com/anhtuanphan917/unity-mobile-services)** | Vendor-neutral ads & analytics layer: interstitial pacing, rewarded flow, retry backoff, Firebase event validation, AdMob / MAX adapters. |
+
 ### Currently
 
 - 🔭 Building gameplay and core systems for *Rise of Animals: Corrupted Brain*, a roguelike deckbuilder in Unity.
