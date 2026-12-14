@@ -11,7 +11,7 @@
 ### About me
 
 - 🎮 Game developer based in **Ho Chi Minh City, Vietnam**, with 2+ years of experience building games in **Unity (C#)**.
-- 🚀 Contributed to **3 titles released on Steam** and several **Android mobile** projects.
+- 🚀 Contributed to **3 Steam titles** (2 released, 1 upcoming) and several **Android mobile** projects.
 - 🧩 Focus: gameplay & combat systems, UI, Spine animation, VFX, and custom **Unity editor tools** that speed up production.
 - 🏗️ I care about clean, modular architecture: **SOLID**, clear separation between data and view layers, and event-driven communication.
 - 🎓 B.Sc. in Information Technology – Vietnam Aviation Academy.
@@ -39,11 +39,31 @@
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Steam](https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white)
 
-### Projects
+### Games on Steam
 
-Released games, videos and project details are on my **[portfolio](https://majestic-tiramisu-401cb1.netlify.app)**.
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://store.steampowered.com/app/4626050/Rise_of_Animals_Gang_War/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4626050/5fcd9fc8f461147941baf5031896190c331bdfcd/header.jpg" alt="Rise of Animals: Gang War"/></a>
+      <br/><b>Rise of Animals: Gang War</b>
+      <br/><sub>Deckbuilding auto-battler · Early Access (Nov 2026)</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://store.steampowered.com/app/3804740/Cozy_Jozy/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3804740/61fd2adb6bc1ca0a1f035f47ac4d665e110c8e19/header.jpg" alt="Cozy Jozy"/></a>
+      <br/><b>Cozy Jozy</b>
+      <br/><sub>Cozy room-design simulation · Released (Sep 2025)</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://store.steampowered.com/app/4996520/Rise_of_Animals_Corrupted_Brain/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996520/9c82fe36e05e04d001a5b113bdb7077711569cd1/header.jpg" alt="Rise of Animals: Corrupted Brain"/></a>
+      <br/><b>Rise of Animals: Corrupted Brain</b>
+      <br/><sub>Roguelike deckbuilder · Coming soon</sub>
+    </td>
+  </tr>
+</table>
+
+> Videos and project details are on my **[portfolio](https://majestic-tiramisu-401cb1.netlify.app)**.
 
 ### Currently
 
-- 🔭 Building gameplay and core systems for a 2D action/defense game in Unity.
+- 🔭 Building gameplay and core systems for *Rise of Animals: Corrupted Brain*, a roguelike deckbuilder in Unity.
 - 🌱 Open to **Unity Developer** opportunities (Ho Chi Minh City / Remote).
